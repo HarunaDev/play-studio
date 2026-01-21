@@ -9,3 +9,5 @@ const Home = React.memo((props: string) => {
         </>
     )
 })
+
+export default Home

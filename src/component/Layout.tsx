@@ -1,11 +1,11 @@
 import React from 'react'
-import { Outlet } from 'react-router-dom'
-import { Link } from 'react-router-dom'
+import { Outlet, Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
 
 const Layout = () => {
   return (
     <div>
-        <p className='text-red'>Layout</p>
+        <p className='text-amber-300'>Layout</p>
 
         <ul>
             <li><Link to="/">Home</Link></li>

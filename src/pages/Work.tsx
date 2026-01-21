@@ -2,7 +2,7 @@ import React from 'react'
 
 const Work: React.FC = () => {
   return (
-    <div>Work</div>
+    <h1 className='text-red-500'>Work</h1>
   )
 }
 
